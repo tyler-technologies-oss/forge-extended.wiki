@@ -13,7 +13,7 @@ The term "extended" was chosen to signify that it is a component extension on to
 The following rules aren't intended to hinder the inclusion of various components/patterns, but instead bring guardrails and consistency regarding the implementation and governance of this project.
 
 1. First and foremost, an extended component should implement a pattern documented within the Tyler Forge™ design system.
-    * If the pattern does not yet exist within the design system, the pattern should be defined and documented beforehand.
+    * If the pattern does not yet exist within the design system, the pattern should be defined, designed, tested and documented beforehand.
 2. The component should be 100% generic as to not contain any product/application specific contents.
 3. The component should solve a specific need to provide consistency and cohesiveness within the Tyler Forge™ ecosystem across multiple products.
 4. The component should not be overly configurable.
