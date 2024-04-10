@@ -18,6 +18,7 @@ The following rules aren't intended to hinder the inclusion of various component
 3. The component should solve a specific need to provide consistency and cohesiveness within the Tyler Forge™ ecosystem across multiple products.
 4. The component should not be overly configurable.
     * There will of course be some level of configuration required for various components, but the configuration should not enable the potential for visual inconsistency where possible.
+    * The encapsulated design has no volatility in its use-cases.
 5. The component has received at least three (3) votes for inclusion, or has received separate approval by the governance committee.
 6. The component has a design mock created that has been reviewed by the governance committee.
 7. The component has been designed with accessibility in mind.
